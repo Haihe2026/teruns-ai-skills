@@ -2,7 +2,7 @@
 
 [Free photo checker](https://teruns.com/skills/listing-image-audit?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=audit) · [Product Motion editor](https://teruns.com/motion?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=video) · [Examples](https://github.com/Haihe2026/awesome-product-visuals)
 
-Bilder prüfen und 720p-Videos lokal exportieren ist kostenlos. Motion Studio ist als Einmalkauf in USD per Stripe oder PayPal erhältlich. Bilderzeugung und Guthabenkauf pausieren derzeit.
+Fotocheck und 720p-Export sind kostenlos. Motion Studio ist ein Einmalkauf. Cloudbilder nutzen separate Guthaben. Einmalkäufe in USD über Stripe oder PayPal, monatliche Abos über Stripe. [Beispiel mit weißem Hintergrund](https://teruns.com/skills/amazon-main-image?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=white_bottle)
 
 [![check](https://github.com/Haihe2026/teruns-ai-skills/actions/workflows/check.yml/badge.svg)](https://github.com/Haihe2026/teruns-ai-skills/actions/workflows/check.yml) [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-2ea44f)](https://agentskills.io) [![Works with](https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor-555)](#installation) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
@@ -22,7 +22,7 @@ TikTok Shop und Etsy — direkt in Claude Code, Codex, Cursor oder jedem Agenten
 
 Credits: **2K-Bild = 1 Credit, 4K-Bild = 2 Credits.** Fehlgeschlagene Bilder werden nicht berechnet.
 Sobald der Dienst verfügbar ist, erhalten berechtigte neue Konten bei der ersten Geräteverknüpfung ein Testguthaben.
-Tarife: [teruns.com/checkout](https://teruns.com/checkout).
+Tarife: [teruns.com/checkout](https://teruns.com/checkout?ref=listing-image-set&utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=pricing).
 
 ## Installation
 

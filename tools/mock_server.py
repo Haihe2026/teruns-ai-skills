@@ -62,7 +62,7 @@ class H(BaseHTTPRequestHandler):
             if not self.authed():
                 return self.send(401, {"error": "invalid_token"})
             return self.send(200, {"credits": STATE["credits"], "trial_images": STATE["trial"], "plan": "trial",
-                                   "renews_at": None, "pricing_url": "https://teruns.com/checkout"})
+                                   "renews_at": None, "pricing_url": "https://teruns.com/checkout?ref=listing-image-set"})
         self.send(404, {"error": "not_found"})
 
     def do_POST(self):

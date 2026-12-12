@@ -58,7 +58,7 @@ and stored by the client at `~/.teruns/credentials.json` with mode 600.
 ### `GET /balance`
 
 ```json
-{ "credits": 92, "trial_images": 0, "plan": "starter", "renews_at": "2026-11-22", "pricing_url": "https://teruns.com/checkout" }
+{ "credits": 92, "trial_images": 0, "plan": "starter", "renews_at": "2026-11-22", "pricing_url": "https://teruns.com/checkout?ref=listing-image-set" }
 ```
 
 `trial_images`: free 2K renders left (0 or 1, see section 4).
@@ -114,7 +114,7 @@ Field notes:
   that is where Teruns' know-how stays private).
 - `locale`: language for any text drawn in the image. Text in the image must be in
   this language only.
-- `reference_images`: up to 4, each up to 15 MB (JPEG, PNG, WebP).
+- `reference_images`: up to 3, each up to 10 MiB (JPEG, PNG, WebP). The image processor stores references at shareable links. Do not submit private material. A 2K or 4K output is resized from a 1K render.
 
 `200`:
 

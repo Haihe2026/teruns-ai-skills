@@ -32,7 +32,7 @@ import uuid
 
 CLIENT_VERSION = "0.2.0"
 DEFAULT_BASE = "https://teruns.com/api/v1"
-MAX_REF_BYTES = 15 * 1024 * 1024
+MAX_REF_BYTES = 10 * 1024 * 1024
 SIZES = ("2K", "4K")
 
 
@@ -117,7 +117,7 @@ def handle_common(status: int, payload: dict, extra: dict | None = None) -> None
     if status == 402:
         out({"status": "insufficient_credits",
              "reason": payload.get("error", "insufficient_credits"),
-             "checkout_url": payload.get("checkout_url", "https://teruns.com/checkout"),
+             "checkout_url": payload.get("checkout_url", "https://teruns.com/checkout?ref=listing-image-set"),
              "credits_needed": payload.get("credits_needed"),
              "credits_left": payload.get("credits_left"), **extra}, 3)
     if status == 0 or status >= 400:
@@ -204,6 +204,8 @@ def parse_px(s: str | None) -> list[int] | None:
 
 
 def cmd_generate(a: argparse.Namespace) -> None:
+    if len(a.ref) > 3:
+        out({"status": "error", "error": "reference_too_large", "detail": "Up to three reference photos per shot"}, 1)
     prompt = a.prompt
     if a.prompt_file:
         prompt = pathlib.Path(a.prompt_file).expanduser().read_text(encoding="utf-8")

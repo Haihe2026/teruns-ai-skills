@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "catalog_version": "2026-12-12.1",
+  "catalog_version": "2026-12-12.2",
   "storefront": "https://teruns.com",
-  "pricing_url": "https://teruns.com/checkout",
+  "pricing_url": "https://teruns.com/checkout?ref=listing-image-set",
   "checkout_url": "https://teruns.com/checkout",
   "repository": "https://github.com/Haihe2026/teruns-ai-skills",
   "install_all": "npx skills add Haihe2026/teruns-ai-skills",

@@ -2,7 +2,7 @@
 
 [Free photo checker](https://teruns.com/skills/listing-image-audit?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=audit) · [Product Motion editor](https://teruns.com/motion?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=video) · [Examples](https://github.com/Haihe2026/awesome-product-visuals)
 
-写真のチェックと 720p 動画の書き出しはローカルで無料です。Motion Studio は Stripe または PayPal で米ドルの買い切りです。クラウド画像生成とクレジット販売は現在休止中です。
+写真のチェックと 720p 動画の書き出しは無料です。Motion Studio は買い切り、クラウド画像は別のクレジット制です。一括払いは Stripe または PayPal、月額は Stripe に対応し、米ドルで決済します。 [白背景の作例を見る](https://teruns.com/skills/amazon-main-image?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=white_bottle)
 
 [![check](https://github.com/Haihe2026/teruns-ai-skills/actions/workflows/check.yml/badge.svg)](https://github.com/Haihe2026/teruns-ai-skills/actions/workflows/check.yml) [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-2ea44f)](https://agentskills.io) [![Works with](https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor-555)](#インストール) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
@@ -22,7 +22,7 @@ Claude Code、Codex、Cursor など `SKILL.md` を読めるエージェントの
 
 クレジット：**2K 画像 = 1、4K 画像 = 2。** 生成に失敗した場合は消費されません。
 サービス提供時は、対象の新規アカウントで端末を初めて連携すると、試用クレジットが 1 つ付与されます。
-プラン：[teruns.com/checkout](https://teruns.com/checkout)。
+プラン：[teruns.com/checkout](https://teruns.com/checkout?ref=listing-image-set&utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=pricing)。
 
 ## インストール
 

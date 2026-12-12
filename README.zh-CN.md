@@ -2,7 +2,7 @@
 
 [免费检查商品图](https://teruns.com/skills/listing-image-audit?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=audit) · [商品动效编辑器](https://teruns.com/motion?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=video) · [Examples](https://github.com/Haihe2026/awesome-product-visuals)
 
-免费在本地验图、导出 720p 视频。Motion Studio 支持 Stripe 或 PayPal 美元买断。云端生图及其额度销售现已暂停。
+本地验图和 720p 视频导出免费。Motion Studio 一次买断，云端图片按额度单独计费。一次性付款支持 Stripe 和 PayPal，月订阅使用 Stripe，均以美元结算。 [查看水瓶白底图前后对照](https://teruns.com/skills/amazon-main-image?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=white_bottle)
 
 [![check](https://github.com/Haihe2026/teruns-ai-skills/actions/workflows/check.yml/badge.svg)](https://github.com/Haihe2026/teruns-ai-skills/actions/workflows/check.yml) [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-2ea44f)](https://agentskills.io) [![Works with](https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor-555)](#安装) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
@@ -22,7 +22,7 @@
 
 点数：**2K 图 1 点，4K 图 2 点。** 生成失败不扣点。
 云端服务开放时，符合条件的新账号首次绑定设备可获得 1 个试用额度。
-套餐：[teruns.com/checkout](https://teruns.com/checkout)。
+套餐：[teruns.com/checkout](https://teruns.com/checkout?ref=listing-image-set&utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=pricing)。
 
 ## 安装
 

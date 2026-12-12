@@ -2,7 +2,7 @@
 
 [Free photo checker](https://teruns.com/skills/listing-image-audit?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=audit) · [Product Motion editor](https://teruns.com/motion?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=video) · [Examples](https://github.com/Haihe2026/awesome-product-visuals)
 
-Check a photo or export a 720p video locally for free. Buy Motion Studio once in USD via Stripe or PayPal. Cloud image generation and credit sales are currently paused.
+Check a photo or export a 720p video for free. Motion Studio is a one-time purchase. Cloud photos use separate credits. Pay in USD with Stripe or PayPal for one-time plans. Monthly subscriptions use Stripe. [See the white-background example](https://teruns.com/skills/amazon-main-image?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=white_bottle)
 
 [![check](https://github.com/Haihe2026/teruns-ai-skills/actions/workflows/check.yml/badge.svg)](https://github.com/Haihe2026/teruns-ai-skills/actions/workflows/check.yml) [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-2ea44f)](https://agentskills.io) [![Works with](https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor-555)](#install) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
@@ -26,7 +26,7 @@ and A+ Content without a photo studio.
 
 Credits: **2K image = 1 credit, 4K image = 2 credits.** Failed renders are not charged.
 When available, the first device authorization on an eligible new account grants one trial credit.
-Plans: [teruns.com/checkout](https://teruns.com/checkout).
+Plans: [teruns.com/checkout](https://teruns.com/checkout?ref=listing-image-set&utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=pricing).
 
 ## Install
 
