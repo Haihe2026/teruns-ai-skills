@@ -1,5 +1,7 @@
 # Teruns AI Skills · Listing Studio
 
+[Compare two shots](https://teruns.com/before-after?case=paired&utm_source=github&utm_medium=listing_readme&utm_campaign=compare&utm_content=paired) · [Resize product photos](https://teruns.com/photo-resizer?case=cover&utm_source=github&utm_medium=listing_readme&utm_campaign=resizer&utm_content=cover)
+
 [Free photo checker](https://teruns.com/skills/listing-image-audit?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=audit) · [Product Motion editor](https://teruns.com/motion?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=video) · [Examples](https://github.com/Haihe2026/awesome-product-visuals)
 
 Check a photo or export a 720p video for free. Motion Studio is a one-time purchase. Cloud photos use separate credits. Pay in USD with Stripe or PayPal for one-time plans. Monthly subscriptions use Stripe. [See the white-background example](https://teruns.com/skills/amazon-main-image?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=white_bottle)

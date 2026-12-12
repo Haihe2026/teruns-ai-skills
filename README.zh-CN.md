@@ -1,5 +1,7 @@
 # Teruns AI Skills · Listing Studio
 
+[免费制作前后对比视频](https://teruns.com/before-after?case=paired&utm_source=github&utm_medium=listing_readme&utm_campaign=compare&utm_content=paired) · [一键导出三种商品图尺寸](https://teruns.com/photo-resizer?case=cover&utm_source=github&utm_medium=listing_readme&utm_campaign=resizer&utm_content=cover)
+
 [免费检查商品图](https://teruns.com/skills/listing-image-audit?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=audit) · [商品动效编辑器](https://teruns.com/motion?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=video) · [Examples](https://github.com/Haihe2026/awesome-product-visuals)
 
 本地验图和 720p 视频导出免费。Motion Studio 一次买断，云端图片按额度单独计费。一次性付款支持 Stripe 和 PayPal，月订阅使用 Stripe，均以美元结算。 [查看水瓶白底图前后对照](https://teruns.com/skills/amazon-main-image?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=white_bottle)
