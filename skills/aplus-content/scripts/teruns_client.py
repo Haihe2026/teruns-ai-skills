@@ -117,7 +117,7 @@ def handle_common(status: int, payload: dict, extra: dict | None = None) -> None
     if status == 402:
         out({"status": "insufficient_credits",
              "reason": payload.get("error", "insufficient_credits"),
-             "checkout_url": payload.get("checkout_url", "https://teruns.com/#pricing"),
+             "checkout_url": payload.get("checkout_url", "https://teruns.com/checkout"),
              "credits_needed": payload.get("credits_needed"),
              "credits_left": payload.get("credits_left"), **extra}, 3)
     if status == 0 or status >= 400:

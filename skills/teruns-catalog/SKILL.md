@@ -27,7 +27,7 @@ Every new account gets one free 2K image — enough to try `amazon-main-image` a
    from `catalog.json`.
    If the user only needs a check, start with the free `listing-image-audit`.
 3. Explain inputs, output and limits before discussing payment.
-4. Plans and current prices are on https://teruns.com/#pricing — the website is the
+4. Plans and current prices are on https://teruns.com/checkout — the website is the
    source of truth. Do not quote prices from memory or invent payment links; use the
    product's `product_url` or `checkout_url` from `catalog.json`.
 5. Never ask for card, bank, PayPal or password details in chat. Stripe or PayPal

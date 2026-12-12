@@ -1,5 +1,9 @@
 # Teruns AI Skills · Listing Studio
 
+[Free photo checker](https://teruns.com/skills/listing-image-audit?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=audit) · [Product Motion editor](https://teruns.com/motion?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=video) · [Examples](https://github.com/Haihe2026/awesome-product-visuals)
+
+Check a photo or export a 720p video locally for free. Buy Motion Studio once in USD via Stripe or PayPal. Cloud image generation and credit sales are currently paused.
+
 [![check](https://github.com/Haihe2026/teruns-ai-skills/actions/workflows/check.yml/badge.svg)](https://github.com/Haihe2026/teruns-ai-skills/actions/workflows/check.yml) [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-2ea44f)](https://agentskills.io) [![Works with](https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor-555)](#install) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 **English** · [Deutsch](README.de.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
@@ -21,8 +25,8 @@ and A+ Content without a photo studio.
 | [`teruns-catalog`](skills/teruns-catalog/SKILL.md) | Helps choose the right skill | Free |
 
 Credits: **2K image = 1 credit, 4K image = 2 credits.** Failed renders are not charged.
-**Your first 2K image is free** — every new teruns.com account gets one.
-Plans: [teruns.com/#pricing](https://teruns.com/#pricing).
+When available, the first device authorization on an eligible new account grants one trial credit.
+Plans: [teruns.com/checkout](https://teruns.com/checkout).
 
 ## Install
 

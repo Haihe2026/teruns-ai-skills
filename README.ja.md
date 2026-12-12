@@ -1,5 +1,9 @@
 # Teruns AI Skills · Listing Studio
 
+[Free photo checker](https://teruns.com/skills/listing-image-audit?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=audit) · [Product Motion editor](https://teruns.com/motion?utm_source=github&utm_medium=readme&utm_campaign=listing_studio&utm_content=video) · [Examples](https://github.com/Haihe2026/awesome-product-visuals)
+
+写真のチェックと 720p 動画の書き出しはローカルで無料です。Motion Studio は Stripe または PayPal で米ドルの買い切りです。クラウド画像生成とクレジット販売は現在休止中です。
+
 [![check](https://github.com/Haihe2026/teruns-ai-skills/actions/workflows/check.yml/badge.svg)](https://github.com/Haihe2026/teruns-ai-skills/actions/workflows/check.yml) [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-2ea44f)](https://agentskills.io) [![Works with](https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor-555)](#インストール) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 [English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · **日本語** · [简体中文](README.zh-CN.md)
@@ -17,8 +21,8 @@ Claude Code、Codex、Cursor など `SKILL.md` を読めるエージェントの
 | [`teruns-catalog`](skills/teruns-catalog/SKILL.md) | 最適な skill 選びを手伝います | 無料 |
 
 クレジット：**2K 画像 = 1、4K 画像 = 2。** 生成に失敗した場合は消費されません。
-**最初の 2K 画像 1 枚は無料**です（teruns.com の新規アカウントごとに 1 回）。
-プラン：[teruns.com/#pricing](https://teruns.com/#pricing)。
+サービス提供時は、対象の新規アカウントで端末を初めて連携すると、試用クレジットが 1 つ付与されます。
+プラン：[teruns.com/checkout](https://teruns.com/checkout)。
 
 ## インストール
 

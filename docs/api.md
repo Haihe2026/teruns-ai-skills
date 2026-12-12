@@ -58,7 +58,7 @@ and stored by the client at `~/.teruns/credentials.json` with mode 600.
 ### `GET /balance`
 
 ```json
-{ "credits": 92, "trial_images": 0, "plan": "starter", "renews_at": "2026-11-22", "pricing_url": "https://teruns.com/#pricing" }
+{ "credits": 92, "trial_images": 0, "plan": "starter", "renews_at": "2026-11-22", "pricing_url": "https://teruns.com/checkout" }
 ```
 
 `trial_images`: free 2K renders left (0 or 1, see section 4).

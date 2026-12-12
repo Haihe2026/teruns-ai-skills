@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "catalog_version": "2026-10-22.6",
+  "catalog_version": "2026-12-12.1",
   "storefront": "https://teruns.com",
-  "pricing_url": "https://teruns.com/#pricing",
+  "pricing_url": "https://teruns.com/checkout",
   "checkout_url": "https://teruns.com/checkout",
   "repository": "https://github.com/Haihe2026/teruns-ai-skills",
   "install_all": "npx skills add Haihe2026/teruns-ai-skills",
@@ -32,11 +32,11 @@
         "zh": "Listing 整套商品图"
       },
       "summary": {
-        "en": "A full, marketplace-compliant image set from one product photo: main, infographic, close-up, lifestyle, size and in-the-box, in 2K or 4K.",
+        "en": "A full, marketplace image set from one product photo: main, infographic, close-up, lifestyle, size and in-the-box, in 2K or 4K.",
         "de": "Ein komplettes, regelkonformes Bilderset aus einem Produktfoto: Hauptbild, Infografik, Detail, Lifestyle, Maße und Lieferumfang, in 2K oder 4K.",
         "fr": "Un jeu d'images complet et conforme à partir d'une photo : principale, infographie, gros plan, mise en situation, dimensions et contenu du colis, en 2K ou 4K.",
         "ja": "商品写真 1 枚から規約に沿った画像一式：メイン、インフォグラフィック、クローズアップ、使用シーン、サイズ、同梱物。2K / 4K。",
-        "zh": "一张商品照片生成整套合规商品图：主图、卖点图、细节图、场景图、尺寸图、包装清单图，2K 或 4K。"
+        "zh": "一张商品照片生成整套商品图：主图、卖点图、细节图、场景图、尺寸图、包装清单图，2K 或 4K。"
       }
     },
     {
